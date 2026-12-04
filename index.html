@@ -871,7 +871,7 @@ button{border-radius:12px}
         <li><a href="terms.html" data-en="Terms of use">Общи условия</a></li>
         <li id="ftMail" hidden><a href="#" data-en="Contact">Контакт</a></li></ul></div>
     </div>
-    <p class="ft-legal"><span data-en="The readings are symbolic and meant for self-reflection. They are not predictions and do not replace advice on health, money or important decisions.">Тълкуванията са символни и служат за самонаблюдение. Не са прогноза и не заменят съвет за здраве, пари или важни решения.</span> <span class="ver" data-en="© 2026 Mind Compass · Version 3.7.4 · 04.12.2026">© 2026 Mind Compass · Версия 3.7.4 · 04.12.2026</span></p>
+    <p class="ft-legal"><span data-en="The readings are symbolic and meant for self-reflection. They are not predictions and do not replace advice on health, money or important decisions.">Тълкуванията са символни и служат за самонаблюдение. Не са прогноза и не заменят съвет за здраве, пари или важни решения.</span> <span class="ver" data-en="© 2026 Mind Compass · Version 3.7.5 · 04.12.2026">© 2026 Mind Compass · Версия 3.7.5 · 04.12.2026</span></p>
   </footer>
   <a class="contact-fab" id="contactFab" href="#" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-en="Contact us">Контакт с нас</span></a>
 </div>
@@ -2098,7 +2098,7 @@ function render(name,iso){
   document.getElementById("v-sy").innerHTML=`
   <div class="syn-hero">
     <span class="lbl" style="color:var(--amber-dk);font-weight:700;letter-spacing:.1em;text-transform:uppercase">${tr("Обобщен портрет и житейски компас","Executive Portrait & Life Compass")}</span>
-    <h2>${tr(`Цялата матрица на ${esc(name)} в 3 минути`,`${esc(name)}'s Entire Matrix in 3 Minutes`)}</h2>
+    <h2>${(!name||name==="Вие"||name==="You")?tr("Цялата Ви матрица в 3 минути","Your Entire Matrix in 3 Minutes"):tr(`Цялата матрица на ${esc(name)} в 3 минути`,`${esc(name)}'s Entire Matrix in 3 Minutes`)}</h2>
     <p class="syn-lead">${tr(
       `<strong>1. Кой сте Вие в сърцевината си:</strong> В центъра на матрицата Ви стои <b>Аркан ${RN[M.X]} (${X.n})</b>, а хората Ви разпознават от пръв поглед чрез <b>Аркан ${RN[M.A]} (${A.n})</b>. Това означава, че сте ${X.s}, който навън действа като ${A.s}. Вашата най-силна дарба от рождението е <b>${B.tal.replace(/\.$/,'')}</b>. Когато съчетаете личния си център със Силата на Вашия род (<b>${E[M.J].n}</b>), получавате вътрешната мощ на <b>${E[M.powerCode].n}</b> – способността ${E[M.powerCode].v}.`,
       `<strong>1. Who you are at your core:</strong> At the centre of your matrix stands <b>Arcanum ${RN[M.X]} (${X.n})</b>, while people recognise you at first sight through <b>Arcanum ${RN[M.A]} (${A.n})</b>. This means you are ${X.s} who outwardly acts as ${A.s}. Your strongest birth gift is <b>${B.tal.replace(/\.$/,'')}</b>. When you combine your personal centre with your Ancestral Power (<b>${E[M.J].n}</b>), you unlock the inner strength of <b>${E[M.powerCode].n}</b>—the ability to ${E[M.powerCode].v}.`
