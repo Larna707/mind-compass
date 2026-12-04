@@ -78,3 +78,65 @@
 - **Регресия на сайта** (53 дати, BG и EN): изчисленията са идентични; 20 текстови полета се различават, всички само в одобрените текстове. `tests/baseline-v3.8-B1.json`.
 - **Независима проверка на формулите:** 5 215 дати — 0 разминавания.
 - **Регресия на доклада** (64 пълни доклада, 32 дати × BG/EN, ред по ред спрямо v3.7.5): 314 променени реда, всички съдържат одобрен текст или новия етикет; неочаквани — 0.
+## Пакет B2 · Капани · внедрен локално 04.12.2026
+
+Одобрение: Елена, 04.12.2026 (окончателно, след 6 коригирани реда). Обхват: 32 от 110 капана (BG и EN), въвеждащото изречение и един съвет (TR-13.4). Изчисленията и всички останали полета не са променени.
+
+### Въвеждащо изречение (ново)
+
+„Възможни капани, когато енергията е в минус.“ / “Possible traps when this energy is out of balance.” — показва се:
+- под заглавието „Сянката и как да я обърнете“ в таб „22 аркана“;
+- под заглавието „Слаби места и капани“ в таб „Резюме“.
+
+### Съвет TR-13.4 (Трансформация)
+
+| Старо BG | Ново BG | Старо EN | Ново EN |
+|---|---|---|---|
+| Излизайте всеки ден навън и се движете; природата помага. | Излизайте всеки ден навън и се движете – това помага мислите да се подредят. | Go outside and move every day; nature helps. | Go outside and move every day – it helps to put your thoughts in order. |
+
+### Капани · 32
+
+| ID | Аркан | Старо BG | Ново BG | Старо EN | Ново EN |
+|---|---|---|---|---|---|
+| TR-1.3 | Магът | Използвате думите, за да убедите на всяка цена. | Може да убеждавате на всяка цена, дори когато е по-добре да изслушате. | You use words to persuade at any cost. | You may push to persuade at any cost, even when listening would serve you better. |
+| TR-2.4 | Жрицата | Мълчите нарочно и използвате знанието като власт. | Може да не споделяте информация, която би била полезна за другите. | You stay silent on purpose and use knowledge as power. | You may not share information that would be useful to others. |
+| TR-2.5 | Жрицата | Мислите Ви не спират и Ви държат будни. | Мислите Ви може да не спират дори вечер. | Your thoughts don't stop and keep you awake. | Your thoughts may keep running, even late in the evening. |
+| TR-3.1 | Императрицата | Грижата Ви задушава и контролира. | Грижата Ви може да стане прекалена и да се превърне в контрол. | Your care smothers and controls. | Your care may become too much and turn into control. |
+| TR-3.3 | Императрицата | Отлагате и се оставяте на мързела. | Може да отлагате и да Ви е трудно да започнете. | You procrastinate and give in to inertia. | You may put things off and find it hard to get started. |
+| TR-5.1 | Жрецът | Поучавате и морализаторствате. | Може да давате готови отговори и съвети, вместо да разговаряте. | You lecture others and act as though you know best. | You may hand out ready-made answers and advice instead of having a conversation. |
+| TR-6.4 | Влюбените | Идеализирате и после се разочаровате. | Може да идеализирате другия и впоследствие да се разочаровате. | You idealise and then feel disappointed. | You may idealise the other person and later feel disappointed. |
+| TR-7.4 | Колесницата | Бягате в работата от чувствата си. | Може да насочвате вниманието си към работата, когато възникнат трудни емоции. | You escape your feelings into work. | You may turn your attention to work when difficult emotions arise. |
+| TR-9.3 | Отшелникът | Мислите мрачно и песимистично. | Може по-лесно да забелязвате трудностите, отколкото доброто. | You think gloomily and pessimistically. | You may notice difficulties more readily than what is going well. |
+| TR-10.1 | Колелото на късмета | Чакате късмета, вместо да действате. | Може да чакате подходящ момент или знак, вместо да действате. | You wait for luck instead of acting. | You may wait for the right moment or a sign instead of acting. |
+| TR-11.2 | Сила | Потискате емоциите, докато не избухнете. | Може да задържате емоциите, докато не излязат наведнъж. | You suppress emotions until you explode. | You may hold emotions in until they come out all at once. |
+| TR-11.4 | Сила | Използвате силата, за да надделеете. | Може да използвате силата си, за да надделеете, вместо да търсите общо решение. | You use strength to prevail. | You may use your strength to win rather than to look for a shared solution. |
+| TR-12.4 | Обесеният | Бягате в илюзии и зависимости. | Може да търсите бягство в мечти или навици, които не Ви помагат. | You retreat into fantasies or become caught in unhealthy patterns. | You may look for escape in daydreams or habits that do not help you. |
+| TR-12.5 | Обесеният | Заемате позицията на жертва. | Може да се чувствате като жертва на обстоятелствата. | You take the victim's position. | You may feel like a victim of circumstances. |
+| TR-13.2 | Трансформация | Вземате резки и разрушителни решения. | Може да вземате резки решения, които да засегнат сериозно вече изграденото. | You make abrupt, destructive decisions. | You may make abrupt decisions that seriously affect what you have already built. |
+| TR-13.4 | Трансформация | Натежават Ви мрачни мисли. | Понякога мислите Ви може да станат тежки и мрачни. | Gloomy thoughts weigh on you. | At times your thoughts may become heavy and gloomy. |
+| TR-13.5 | Трансформация | Унищожавате и доброто заедно с лошото. | Може да изхвърлите и доброто заедно с лошото. | You destroy the good along with the bad. | You may throw out the good along with the bad. |
+| TR-14.3 | Умереност | Емоциите Ви се люшкат. | Възможно е настроението Ви да се променя осезаемо в различни ситуации. | Your emotions swing. | Your mood may shift noticeably in different situations. |
+| TR-15.1 | Дяволът | Попадате в зависимости: навици, хора, работа. | Може да развиете нездравословна привързаност към навици, хора или работа. | You become caught in dependencies involving habits, people or work. | You may develop an unhealthy attachment to habits, people or work. |
+| TR-15.2 | Дяволът | Манипулирате. | Може да се опитвате да влияете на ситуацията непряко, вместо ясно да заявите какво искате. | You manipulate. | You may try to influence a situation indirectly instead of stating clearly what you want. |
+| TR-15.3 | Дяволът | Контролирате и ревнувате. | Може да се опитвате да контролирате другия и да изпитвате ревност. | You control and get jealous. | You may try to control the other person and feel jealous. |
+| TR-16.3 | Кулата | Трупате напрежение, което избухва. | Напрежението може да се трупа, докато не избухне. | You build up tension that explodes. | Tension may build up until it bursts out. |
+| TR-17.3 | Звездата | Сравнявате се и завиждате. | Може да се сравнявате с другите и да изпитвате завист. | You compare yourself with others and feel envious. | You may compare yourself with others and feel envious. |
+| TR-18.1 | Луната | Страховете и тревогата Ви управляват. | Възможно е страховете и тревогите да заемат голямо място в мислите Ви. | Fear and anxiety begin to take control. | Fears and worries may take up a lot of space in your thoughts. |
+| TR-18.2 | Луната | Заблуждавате себе си. | Може да си затваряте очите за неща, които не искате да видите. | You deceive yourself. | You may turn a blind eye to things you would rather not see. |
+| TR-18.3 | Луната | Не вярвате на хората и подозирате. | Може да Ви е трудно да се доверите и да подозирате скрити намерения. | You distrust people and become suspicious of their intentions. | You may find it hard to trust others and suspect hidden motives. |
+| TR-19.2 | Слънцето | Ставате горди и високомерни. | Може да пренебрегвате приноса на другите, когато сте в центъра на вниманието. | You become proud and arrogant. | When you are in the spotlight, you may overlook other people's contribution. |
+| TR-19.4 | Слънцето | Поставяте себе си в центъра. | Може да поставяте себе си в центъра на разговора. | You make yourself the centre of attention. | You may put yourself at the centre of the conversation. |
+| TR-20.2 | Съд | Осъждате себе си и другите. | Може да съдите строго себе си и другите. | You judge yourself and others. | You may judge yourself and others harshly. |
+| TR-21.5 | Светът | Ставате повърхностни от многото неща. | Може да се разпилявате в много неща, без да навлизате в дълбочина. | You become superficial by spreading yourself across too many things. | You may spread yourself across many things without going into depth. |
+| TR-22.1 | Глупакът | Държите се безотговорно. | Може да избягвате задълженията. | You act irresponsibly. | You may avoid obligations. |
+| TR-22.4 | Глупакът | Живеете в хаос и разпиляност. | Може да живеете в хаос и да Ви е трудно да се съсредоточите. | You live in chaos and struggle to stay focused. | Your life may become chaotic, and you may find it hard to stay focused. |
+
+### Тестове B2
+- **Автоматично сравнение на данните** (спрямо B1, BG и EN): променени капани — 32 на език, всички дословно по одобрението; непроменени — 78; променени съвети — само TR-13.4; 0 промени в описанията на арканите, ключовите думи, плюсовете и сферите.
+- **Регресия на сайта** (53 дати): изчисленията са идентични; различават се 4 полета (таб „Резюме“, 2 дати × BG/EN) и разликата е само новото въвеждащо изречение. `tests/baseline-v3.8-B2.json`.
+- **Независима проверка на формулите:** 5 215 дати — 0 разминавания.
+- **Регресия на доклада** (64 пълни доклада спрямо B1): 24 променени реда, всички с одобрен текст; неочаквани — 0.
+- **Самостоятелни контексти:**
+  - „Енергия на деня“ („Внимавайте:“ + един от 5-те капана): в 110-те капана не остава нито един от етикетите „манипулирате“, „високомерни“, „безотговорно“, „мързел“, „завиждате“, „Ви управляват“, „нарочно“, „морализаторствате“, „повърхностни“, „заблуждавате“ (BG и EN).
+  - Синтез (първият капан на кармичния урок): 6 от 22-та първи капана са пренаписани (3, 5, 10, 15, 18, 22). Останалите 16 са сред одобрените непроменени и описват поведение („Изолирате се и оставате сами.“). **Предложение за етап C:** в шаблона на синтеза да се добави рамка от вида „Възможен капан: …“.
+  - Съвместимост (първите два капана на центъра): същите текстове като по-горе; без етикети.
