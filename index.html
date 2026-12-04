@@ -619,7 +619,8 @@ button{border-radius:12px}
 .rpt-list{margin:0 0 10px;padding-left:22px;line-height:1.7}.rpt-list li{margin-bottom:6px}
 .rpt-dl{margin:0}.rpt-dl dt{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#287B91;margin-top:10px}.rpt-dl dd{margin:2px 0 0;line-height:1.65}
 .rpt-fig{margin:14px auto;max-width:380px;text-align:center}.rpt-fig svg{width:100%;height:auto}.rpt-fig figcaption{font-size:.8rem;color:#55636E}
-.rpt-tbl{width:100%;border-collapse:collapse;font-size:.88rem}.rpt-tbl th{text-align:left;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#55636E;border-bottom:2px solid #E8DFCE;padding:6px}
+.rpt-tbl{width:100%;border-collapse:collapse;font-size:.88rem}
+@media screen and (max-width:640px){.rpt-tbl thead{display:none}.rpt-tbl,.rpt-tbl tbody,.rpt-tbl tr,.rpt-tbl td{display:block;width:100%}.rpt-tbl tr{border:1px solid #E8DFCE;border-radius:12px;padding:10px 14px;margin:0 0 10px;background:#fff}.rpt-tbl td{border:0;padding:4px 0}.rpt-tbl td[data-l]{display:flex;justify-content:space-between;gap:12px;align-items:baseline;text-align:right}.rpt-tbl td[data-l]::before{content:attr(data-l);flex:none;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#55636E}.rpt-tbl td:first-child{margin-bottom:4px;padding-bottom:6px;border-bottom:1px solid #E8DFCE}.rpt-tot td{background:none}.rpt-tbl tr.rpt-tot{background:#F7F4E8}}.rpt-tbl th{text-align:left;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#55636E;border-bottom:2px solid #E8DFCE;padding:6px}
 .rpt-tbl td{border-bottom:1px solid #E8DFCE;padding:7px 6px;vertical-align:top}.rpt-tot td{font-weight:700;background:#F7F4E8;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .rpt-check{list-style:none;padding-left:0}.rpt-check li::before{content:"□ ";color:#287B91}
 .rpt-end{margin-top:22px!important;font-size:.82rem!important;color:#55636E;border-top:1px solid #E8DFCE;padding-top:10px}
@@ -870,7 +871,7 @@ button{border-radius:12px}
         <li><a href="terms.html" data-en="Terms of use">Общи условия</a></li>
         <li id="ftMail" hidden><a href="#" data-en="Contact">Контакт</a></li></ul></div>
     </div>
-    <p class="ft-legal"><span data-en="The readings are symbolic and meant for self-reflection. They are not predictions and do not replace advice on health, money or important decisions.">Тълкуванията са символни и служат за самонаблюдение. Не са прогноза и не заменят съвет за здраве, пари или важни решения.</span> <span class="ver" data-en="© 2026 Mind Compass · Version 3.7 · 04.12.2026">© 2026 Mind Compass · Версия 3.7 · 04.12.2026</span></p>
+    <p class="ft-legal"><span data-en="The readings are symbolic and meant for self-reflection. They are not predictions and do not replace advice on health, money or important decisions.">Тълкуванията са символни и служат за самонаблюдение. Не са прогноза и не заменят съвет за здраве, пари или важни решения.</span> <span class="ver" data-en="© 2026 Mind Compass · Version 3.7.1 · 04.12.2026">© 2026 Mind Compass · Версия 3.7.1 · 04.12.2026</span></p>
   </footer>
   <a class="contact-fab" id="contactFab" href="#" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-en="Contact us">Контакт с нас</span></a>
 </div>
@@ -2912,8 +2913,8 @@ function renderReport(){
   // 6 · Енергия и вътрешен баланс
   ch("balance",tr("Енергия и вътрешен баланс","Energy and Inner Balance"),tr("Вътрешният баланс е символна система за себепознание. Той не е оценка на физическото или психическото здраве, не поставя диагнози и не замества съвет от лекар или психолог.","Inner balance is a symbolic system for self-discovery. It is not an assessment of physical or mental health, does not diagnose anything and does not replace advice from a doctor or psychologist."),"",
     `<table class="rpt-tbl"><thead><tr><th>${tr("Център","Centre")}</th><th>${tr("Линия на Земята","Earth Line")}</th><th>${tr("Линия на Небето","Sky Line")}</th><th>${tr("Емоции (ключ)","Emotions (key)")}</th></tr></thead><tbody>
-     ${M.chakras.map(c=>`<tr><td><b>${c.num}. ${LANG==="en"?c.skEn:c.skBg}</b><br><small>${(LANG==="en"?c.en:c.bg).split(" · ")[1]||""}</small></td><td>${c.p} · ${E[c.p].n}</td><td>${c.e} · ${E[c.e].n}</td><td>${c.em} · ${E[c.em].n}</td></tr>`).join("")}
-     <tr class="rpt-tot"><td>${tr("Общ баланс","Overall balance")}</td><td>${M.chTotP} · ${E[M.chTotP].n}</td><td>${M.chTotE} · ${E[M.chTotE].n}</td><td>${M.chTotEm} · ${E[M.chTotEm].n}</td></tr></tbody></table>
+     ${M.chakras.map(c=>`<tr><td><b>${c.num}. ${LANG==="en"?c.skEn:c.skBg}</b><br><small>${(LANG==="en"?c.en:c.bg).split(" · ")[1]||""}</small></td><td data-l="${tr("Линия на Земята","Earth Line")}">${c.p} · ${E[c.p].n}</td><td data-l="${tr("Линия на Небето","Sky Line")}">${c.e} · ${E[c.e].n}</td><td data-l="${tr("Емоции (ключ)","Emotions (key)")}">${c.em} · ${E[c.em].n}</td></tr>`).join("")}
+     <tr class="rpt-tot"><td>${tr("Общ баланс","Overall balance")}</td><td data-l="${tr("Линия на Земята","Earth Line")}">${M.chTotP} · ${E[M.chTotP].n}</td><td data-l="${tr("Линия на Небето","Sky Line")}">${M.chTotE} · ${E[M.chTotE].n}</td><td data-l="${tr("Емоции (ключ)","Emotions (key)")}">${M.chTotEm} · ${E[M.chTotEm].n}</td></tr></tbody></table>
      <h3>${tr("Главен емоционален ключ","Master emotional key")} · ${nm(M.chTotEm)}</h3>${P(T(M.chTotEm,"core","bal"),M.chTotEm)}<p class="rpt-fix"><b>${tr("Стъпка:","Step:")}</b> ${T(M.chTotEm,"st")||AX[M.chTotEm].minus[0][1]}</p>`);
 
   // 7 · Съвместимост (само при избран човек)
